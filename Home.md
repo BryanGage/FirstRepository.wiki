@@ -26,7 +26,7 @@ There is no uncertainty that the IoT assumes a significant part in transportatio
 
 Cyberattacks can leave a negative effect on any business as recuperating from an information break requires colossal costs. A similar source reveals to us that most of transportation and coordinations organizations are not paying attention to network protection as they should. Most organizations disregard the significance of passwords and confirmation frameworks. In addition, they even utilize similar passwords for various frameworks. 
 
-It is conceivable to forestall most of network safety issues through the straightforward usage of safety efforts. For instance, by fortifying passwords and teaching representatives on possible dangers. To be sure, the best arrangement with regards to forestalling digital assaults is a Virtual Private Organization. A VPN encodes all information and exercises by steering them through a secured worker. In this way, at whatever point you're utilizing a VPN, no outsider can get to your records or delicate data, which makes you totally undetectable to programmers. 
+It is conceivable to forestall most of network safety issues through the straightforward usage of safety efforts. For instance, by fortifying passwords and teaching representatives on possible dangers. To be sure, the best arrangement with regards to forestalling digital assaults is a Virtual Private Organization. A [vpn extension for chrome](https://veepn.com/vpn-apps/vpn-for-chrome/) encodes all information and exercises by steering them through a secured worker. In this way, at whatever point you're utilizing a VPN, no outsider can get to your records or delicate data, which makes you totally undetectable to programmers. 
 
 ## End 
 
